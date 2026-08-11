@@ -31,10 +31,6 @@
 <img height="165" src="https://github-readme-stats-ashy-sigma-87.vercel.app/api?username=TomazAug&show_icons=true&theme=transparent&title_color=FFD600&icon_color=FFD600&text_color=FFFFFF&bg_color=0D0D0D&border_color=FFD600&hide_border=false" />
 <img height="165" src="https://github-readme-stats-ashy-sigma-87.vercel.app/api/top-langs/?username=TomazAug&layout=compact&theme=transparent&title_color=FFD600&text_color=FFFFFF&bg_color=0D0D0D&border_color=FFD600&hide_border=false" />
 
-<br>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=TomazAug&theme=dark&background=0D0D0D&stroke=FFD600&ring=FFD600&fire=FFD600&currStreakLabel=FFD600&border=FFD600" />
-
 </div>
 
 <br>
