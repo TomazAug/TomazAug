@@ -10,17 +10,7 @@ Desenvolvedor full-stack responsável pelo CRM e pelo site da Drop Viagens, uma 
 
 Formado no Ensino Médio pelo SESI e técnico em Desenvolvimento de Sistemas pelo SENAI São Paulo; hoje curso Ciência e Tecnologia na UFABC. Antes do mercado, passei seis anos em robótica competitiva com a equipe SESI Raidens, de onde veio meu primeiro contato sério com programação, visão computacional e trabalho em equipe.
 
-📌 **Diferenciais:** integração de sistemas e APIs, modelagem de banco para relatórios e indicadores, controle de acesso multiempresa, operação de produção (deploy, rollback, backup) e uso disciplinado de agentes de IA.
-
-## Como trabalho com agentes de IA
-
-Uso Claude Code, Codex, Gemini e Antigravity no dia a dia. A IA acelera a escrita; as decisões, a revisão e a validação são minhas.
-
-- **Contexto antes do código:** regras de arquitetura, convenções e restrições de cada área ficam versionadas no repositório (`CLAUDE.md`, regras por módulo), para o agente seguir o padrão do projeto.
-- **Investigação documentada:** cada mudança relevante começa por um relatório de diagnóstico (causa-raiz, impacto, plano) antes da implementação.
-- **Testes como critério:** só entra o que passa na suíte (mais de 1.400 testes no CRM) e é comparado com o baseline conhecido.
-- **Produção com rede de segurança:** deploy por versão imutável (SHA do commit), rollback documentado, backup antes de alterar dados e trava de segredos antes de cada commit.
-- **Validação humana:** reviso diffs, rodo localmente e confiro em produção antes de considerar uma entrega pronta.
+📌 **Diferenciais:** integração de sistemas e APIs, modelagem de banco para relatórios e indicadores, controle de acesso multiempresa, operação de produção (deploy, rollback, backup).
 
 ## Stack
 
@@ -30,7 +20,7 @@ Uso Claude Code, Codex, Gemini e Antigravity no dia a dia. A IA acelera a escrit
 | TypeScript / JavaScript | Spring Security / JPA | PostgreSQL / SQLite | GitHub Actions / GHCR | Multi-tenant |
 | Tailwind CSS / Radix UI | Node.js / Fastify | Prisma / Flyway | Caddy / Traefik | Testes automatizados |
 | HTML / CSS / Thymeleaf | APIs REST / Webhooks (HMAC) | SQL nativo para relatórios | VPS Linux / systemd | LGPD e gestão de segredos |
-| Acessibilidade (axe) | Jobs agendados / Outbox | Índices e integridade | Backup e rollback | Dev assistido por IA |
+| Acessibilidade (axe) | Jobs agendados / Outbox | Índices e integridade | Backup e rollback | Code review |
 
 ## Experiência recente
 
@@ -75,6 +65,10 @@ Outros: [Fut Society](https://github.com/TomazAug/fut-society) (Node + SQLite, s
 - 🎓 Técnico em Desenvolvimento de Sistemas — SENAI São Paulo (2024–2025)
 - ☁️ Google Cloud Computing Foundations (2024)
 - 🌐 Inglês C2 — EF SET 88/100
+
+## Ferramentas de IA
+
+Claude Code, Codex (ChatGPT), Gemini e Antigravity, usados no desenvolvimento com revisão de código e testes.
 
 ## Contato
 
